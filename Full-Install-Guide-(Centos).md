@@ -48,4 +48,4 @@ add /public after DocumentRoot, So:
 DocumentRoot /home/admin/web/your.domain.tld/public_html/public
 ```
 
-### Step 6： Follow the [Install guide Step 1](https://github.com/windshadowlam/ss-panel/blob/master/README.md)
+### Step 6： Follow the [Install guide Step 1](https://github.com/windshadowlam/ss-panel/blob/master/README.md#step-1)
